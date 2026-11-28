@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T05:35:29.273Z",
+  "updated": "2026-11-28T16:30:46.574Z",
   "source": "finbandy.torneopal.fi (Playwright, palvelinrenderöity HTML)",
   "matches": [
     {
@@ -580,7 +580,7 @@
     },
     {
       "date": "2026-11-28",
-      "time": "15:00",
+      "time": "9–2",
       "sport": "Jääpallo",
       "category": "Miesten Bandyliiga",
       "categoryId": "MBL",
