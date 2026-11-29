@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T16:30:46.574Z",
+  "updated": "2026-11-29T00:57:55.706Z",
   "source": "finbandy.torneopal.fi (Playwright, palvelinrenderöity HTML)",
   "matches": [
     {
@@ -577,24 +577,6 @@
       "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24462",
       "crestA": "https://cdn.torneopal.net/logo/sjpl/2x.png",
       "crestB": "https://cdn.torneopal.net/logo/sjpl/7x.png"
-    },
-    {
-      "date": "2026-11-28",
-      "time": "9–2",
-      "sport": "Jääpallo",
-      "category": "Miesten Bandyliiga",
-      "categoryId": "MBL",
-      "genderGroup": "Miehet",
-      "level": "paasarja",
-      "teamA": "Botnia",
-      "teamB": "WP 35",
-      "venue": "Oulunkylä tj, Hki",
-      "city": "Helsinki",
-      "lat": 60.2185,
-      "lon": 24.9503,
-      "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24884",
-      "crestA": "https://cdn.torneopal.net/logo/sjpl/3x.png",
-      "crestB": "https://cdn.torneopal.net/logo/sjpl/10x.png"
     },
     {
       "date": "2026-12-12",
