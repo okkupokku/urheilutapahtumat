@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T00:57:55.706Z",
+  "updated": "2026-11-29T12:49:06.420Z",
   "source": "finbandy.torneopal.fi (Playwright, palvelinrenderöity HTML)",
   "matches": [
     {
@@ -12,10 +12,10 @@
       "level": "paasarja",
       "teamA": "HIFK",
       "teamB": "Kampparit",
-      "venue": "Kallio tj, Hki",
+      "venue": "Oulunkylä tj, Hki",
       "city": "Helsinki",
-      "lat": 60.1877,
-      "lon": 24.9514,
+      "lat": 60.2185,
+      "lon": 24.9503,
       "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24862",
       "crestA": "https://cdn.torneopal.net/logo/sjpl/2x.png",
       "crestB": "https://cdn.torneopal.net/logo/sjpl/5x.png"
