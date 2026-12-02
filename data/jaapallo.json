@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-01T13:09:43.106Z",
+  "updated": "2026-12-02T13:25:21.883Z",
   "source": "finbandy.torneopal.fi (Playwright, palvelinrenderöity HTML)",
   "matches": [
     {
-      "date": "2026-12-03",
-      "time": "18:30",
+      "date": "2026-NaN-NaN",
+      "time": "Ottelu siirtyy",
       "sport": "Jääpallo",
       "category": "Nuorten Bandyliiga",
       "categoryId": "NUBL",
