@@ -1,25 +1,7 @@
 {
-  "updated": "2026-12-02T13:25:23.626Z",
+  "updated": "2026-12-03T17:41:22.349Z",
   "source": "mestis.fi (Playwright, palvelinrenderöity HTML)",
   "matches": [
-    {
-      "date": "2026-12-02",
-      "time": "18:30",
-      "sport": "Jääkiekko",
-      "category": "Mestis",
-      "categoryId": "Mestis",
-      "genderGroup": "Miehet",
-      "level": "alempi",
-      "teamA": "K-Vantaa",
-      "teamB": "KeuPa HT",
-      "venue": "Vantaan jäähalli",
-      "city": "Vantaa",
-      "lat": 60.271,
-      "lon": 24.836,
-      "matchUrl": "https://mestis.fi/fi/ottelut/2026-2027/runkosarja/2704245/",
-      "crestA": "https://mestis.fi/static/liiga/common/img/team-logos/kiekko-vantaa.v3d7af107.png",
-      "crestB": "https://mestis.fi/static/liiga/common/img/team-logos/keupa.vfa36865d.png"
-    },
     {
       "date": "2026-12-05",
       "time": "17:00",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T13:25:21.883Z",
+  "updated": "2026-12-03T17:41:20.241Z",
   "source": "finbandy.torneopal.fi (Playwright, palvelinrenderöity HTML)",
   "matches": [
     {
@@ -30,17 +30,17 @@
       "level": "alempi",
       "teamA": "Helsinki/",
       "teamB": "Narukerä",
-      "venue": "Kallio tj, Hki",
+      "venue": "Oulunkylä tj, Hki",
       "city": "Helsinki",
-      "lat": 60.1877,
-      "lon": 24.9514,
+      "lat": 60.2185,
+      "lon": 24.9503,
       "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24477",
       "crestA": "https://cdn.torneopal.net/logo/sjpl/2x.png",
       "crestB": "https://cdn.torneopal.net/logo/sjpl/6x.png"
     },
     {
       "date": "2026-12-05",
-      "time": "17:00",
+      "time": "16:30",
       "sport": "Jääpallo",
       "category": "U17",
       "categoryId": "U16",
@@ -48,10 +48,10 @@
       "level": "alempi",
       "teamA": "Helsinki/",
       "teamB": "Narukerä",
-      "venue": "Kallio tj, Hki",
+      "venue": "Oulunkylä tj, Hki",
       "city": "Helsinki",
-      "lat": 60.1877,
-      "lon": 24.9514,
+      "lat": 60.2185,
+      "lon": 24.9503,
       "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24478",
       "crestA": "https://cdn.torneopal.net/logo/sjpl/2x.png",
       "crestB": "https://cdn.torneopal.net/logo/sjpl/6x.png"
@@ -109,6 +109,24 @@
       "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24912",
       "crestA": "https://cdn.torneopal.net/logo/sjpl/2x.png",
       "crestB": "https://cdn.torneopal.net/logo/sjpl/1x.png"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "16:15",
+      "sport": "Jääpallo",
+      "category": "PIC Hki",
+      "categoryId": "PIC",
+      "genderGroup": "Miehet",
+      "level": "alempi",
+      "teamA": "HIFK/",
+      "teamB": "HIFK/",
+      "venue": "Kallio tj, Hki",
+      "city": "Helsinki",
+      "lat": 60.1877,
+      "lon": 24.9514,
+      "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24391",
+      "crestA": "https://cdn.torneopal.net/logo/sjpl/2x.png",
+      "crestB": "https://cdn.torneopal.net/logo/sjpl/2x.png"
     },
     {
       "date": "2026-12-13",
@@ -580,7 +598,7 @@
     },
     {
       "date": "2026-12-12",
-      "time": "15:00",
+      "time": "19:00",
       "sport": "Jääpallo",
       "category": "Miesten Bandyliiga",
       "categoryId": "MBL",
@@ -703,6 +721,24 @@
       "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24400",
       "crestA": "https://cdn.torneopal.net/logo/sjpl/5x.png",
       "crestB": "https://cdn.torneopal.net/logo/sjpl/3x.png"
+    },
+    {
+      "date": "2026-NaN-NaN",
+      "time": "Ottelu siirtyy",
+      "sport": "Jääpallo",
+      "category": "PIC Hki",
+      "categoryId": "PIC",
+      "genderGroup": "Miehet",
+      "level": "alempi",
+      "teamA": "Vesta",
+      "teamB": "HKV",
+      "venue": "Kallio tj, Hki",
+      "city": "Helsinki",
+      "lat": 60.1877,
+      "lon": 24.9514,
+      "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24392",
+      "crestA": "https://cdn.torneopal.net/logo/sjpl/12x.png",
+      "crestB": "https://cdn.torneopal.net/logo/sjpl/5x.png"
     },
     {
       "date": "2027-01-14",
