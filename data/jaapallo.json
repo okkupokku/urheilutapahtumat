@@ -1,25 +1,7 @@
 {
-  "updated": "2026-12-03T17:41:20.241Z",
+  "updated": "2026-12-04T10:04:40.331Z",
   "source": "finbandy.torneopal.fi (Playwright, palvelinrenderöity HTML)",
   "matches": [
-    {
-      "date": "2026-NaN-NaN",
-      "time": "Ottelu siirtyy",
-      "sport": "Jääpallo",
-      "category": "Nuorten Bandyliiga",
-      "categoryId": "NUBL",
-      "genderGroup": "Miehet",
-      "level": "paasarja",
-      "teamA": "Helsinki",
-      "teamB": "WP 35",
-      "venue": "Kallio tj, Hki",
-      "city": "Helsinki",
-      "lat": 60.1877,
-      "lon": 24.9514,
-      "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24430",
-      "crestA": "https://cdn.torneopal.net/logo/sjpl/2x.png",
-      "crestB": "https://cdn.torneopal.net/logo/sjpl/10x.png"
-    },
     {
       "date": "2026-12-05",
       "time": "14:00",
@@ -721,24 +703,6 @@
       "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24400",
       "crestA": "https://cdn.torneopal.net/logo/sjpl/5x.png",
       "crestB": "https://cdn.torneopal.net/logo/sjpl/3x.png"
-    },
-    {
-      "date": "2026-NaN-NaN",
-      "time": "Ottelu siirtyy",
-      "sport": "Jääpallo",
-      "category": "PIC Hki",
-      "categoryId": "PIC",
-      "genderGroup": "Miehet",
-      "level": "alempi",
-      "teamA": "Vesta",
-      "teamB": "HKV",
-      "venue": "Kallio tj, Hki",
-      "city": "Helsinki",
-      "lat": 60.1877,
-      "lon": 24.9514,
-      "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24392",
-      "crestA": "https://cdn.torneopal.net/logo/sjpl/12x.png",
-      "crestB": "https://cdn.torneopal.net/logo/sjpl/5x.png"
     },
     {
       "date": "2027-01-14",
