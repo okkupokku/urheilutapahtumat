@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-05T05:18:01.628Z",
+  "updated": "2026-12-05T16:42:35.667Z",
   "source": "finbandy.torneopal.fi (Playwright, palvelinrenderöity HTML)",
   "matches": [
     {
       "date": "2026-12-05",
-      "time": "14:00",
+      "time": "3–9",
       "sport": "Jääpallo",
       "category": "U17",
       "categoryId": "U16",
@@ -22,7 +22,7 @@
     },
     {
       "date": "2026-12-05",
-      "time": "16:30",
+      "time": "1–4",
       "sport": "Jääpallo",
       "category": "U17",
       "categoryId": "U16",
