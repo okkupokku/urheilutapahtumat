@@ -1,24 +1,7 @@
 {
-  "updated": "2026-12-05T16:42:20.387Z",
+  "updated": "2026-12-06T01:22:14.165Z",
   "source": "spl.torneopal.net widget.php (fixture)",
   "matches": [
-    {
-      "date": "2026-12-05",
-      "time": "13:00",
-      "sport": "Futsal",
-      "category": "Naisten Futsal-Liiga",
-      "categoryId": "FNL",
-      "genderGroup": "Naiset",
-      "teamA": "HIFK FS",
-      "teamB": "FC Nokia",
-      "venue": "Pirkkolan palloiluhalli",
-      "city": "Helsinki",
-      "lat": 60.23243,
-      "lon": 24.909818,
-      "matchUrl": "https://tulospalvelu.palloliitto.fi/match/4270294",
-      "crestA": "https://cdn.torneopal.net/logo/palloliitto/82x.png",
-      "crestB": "https://cdn.torneopal.net/logo/palloliitto/2829x.png"
-    },
     {
       "date": "2026-12-12",
       "time": "13:00",
