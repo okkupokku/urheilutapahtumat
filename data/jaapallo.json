@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T01:59:38.963Z",
+  "updated": "2026-12-10T19:05:08.490Z",
   "source": "finbandy.torneopal.fi (Playwright, palvelinrenderöity HTML)",
   "matches": [
     {
@@ -165,26 +165,8 @@
       "crestB": "https://cdn.torneopal.net/logo/sjpl/3x.png"
     },
     {
-      "date": "2027-01-07",
-      "time": "18:30",
-      "sport": "Jääpallo",
-      "category": "PIC Hki",
-      "categoryId": "PIC",
-      "genderGroup": "Miehet",
-      "level": "alempi",
-      "teamA": "HIFK/",
-      "teamB": "Botnia/",
-      "venue": "Kallio tj, Hki",
-      "city": "Helsinki",
-      "lat": 60.1877,
-      "lon": 24.9514,
-      "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24389",
-      "crestA": "https://cdn.torneopal.net/logo/sjpl/2x.png",
-      "crestB": "https://cdn.torneopal.net/logo/sjpl/3x.png"
-    },
-    {
-      "date": "2027-01-07",
-      "time": "19:45",
+      "date": "2026-NaN-NaN",
+      "time": "Ottelu siirtyy",
       "sport": "Jääpallo",
       "category": "PIC Hki",
       "categoryId": "PIC",
@@ -199,6 +181,24 @@
       "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24390",
       "crestA": "https://cdn.torneopal.net/logo/sjpl/5x.png",
       "crestB": "https://cdn.torneopal.net/logo/sjpl/2x.png"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "20:50",
+      "sport": "Jääpallo",
+      "category": "PIC Hki",
+      "categoryId": "PIC",
+      "genderGroup": "Miehet",
+      "level": "alempi",
+      "teamA": "HIFK/",
+      "teamB": "Botnia/",
+      "venue": "Kallio tj, Hki",
+      "city": "Helsinki",
+      "lat": 60.1877,
+      "lon": 24.9514,
+      "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24389",
+      "crestA": "https://cdn.torneopal.net/logo/sjpl/2x.png",
+      "crestB": "https://cdn.torneopal.net/logo/sjpl/3x.png"
     },
     {
       "date": "2027-01-09",
