@@ -1,25 +1,7 @@
 {
-  "updated": "2026-12-13T10:53:07.929Z",
+  "updated": "2026-12-14T02:58:27.483Z",
   "source": "finbandy.torneopal.fi (Playwright, palvelinrenderöity HTML)",
   "matches": [
-    {
-      "date": "2026-12-13",
-      "time": "13:00",
-      "sport": "Jääpallo",
-      "category": "Miesten Bandyliiga",
-      "categoryId": "MBL",
-      "genderGroup": "Miehet",
-      "level": "paasarja",
-      "teamA": "HIFK",
-      "teamB": "JPS",
-      "venue": "Kallio tj, Hki",
-      "city": "Helsinki",
-      "lat": 60.1877,
-      "lon": 24.9514,
-      "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24902",
-      "crestA": "https://cdn.torneopal.net/logo/sjpl/2x.png",
-      "crestB": "https://cdn.torneopal.net/logo/sjpl/4x.png"
-    },
     {
       "date": "2026-12-17",
       "time": "19:45",
@@ -450,24 +432,6 @@
       "lon": 24.9503,
       "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24462",
       "crestA": "https://cdn.torneopal.net/logo/sjpl/2x.png",
-      "crestB": "https://cdn.torneopal.net/logo/sjpl/7x.png"
-    },
-    {
-      "date": "2026-12-13",
-      "time": "13:00",
-      "sport": "Jääpallo",
-      "category": "Miesten Bandyliiga",
-      "categoryId": "MBL",
-      "genderGroup": "Miehet",
-      "level": "paasarja",
-      "teamA": "Botnia",
-      "teamB": "OLS",
-      "venue": "Oulunkylä tj, Hki",
-      "city": "Helsinki",
-      "lat": 60.2185,
-      "lon": 24.9503,
-      "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24893",
-      "crestA": "https://cdn.torneopal.net/logo/sjpl/3x.png",
       "crestB": "https://cdn.torneopal.net/logo/sjpl/7x.png"
     },
     {
