@@ -1,25 +1,7 @@
 {
-  "updated": "2026-12-17T17:28:15.906Z",
+  "updated": "2026-12-17T23:17:02.621Z",
   "source": "finbandy.torneopal.fi (Playwright, palvelinrenderöity HTML)",
   "matches": [
-    {
-      "date": "2026-12-17",
-      "time": "19:45",
-      "sport": "Jääpallo",
-      "category": "PIC Hki",
-      "categoryId": "PIC",
-      "genderGroup": "Miehet",
-      "level": "alempi",
-      "teamA": "HIFK/",
-      "teamB": "Vesta",
-      "venue": "Kallio tj, Hki",
-      "city": "Helsinki",
-      "lat": 60.1877,
-      "lon": 24.9514,
-      "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24388",
-      "crestA": "https://cdn.torneopal.net/logo/sjpl/2x.png",
-      "crestB": "https://cdn.torneopal.net/logo/sjpl/12x.png"
-    },
     {
       "date": "2026-12-20",
       "time": "13:00",
@@ -433,24 +415,6 @@
       "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24462",
       "crestA": "https://cdn.torneopal.net/logo/sjpl/2x.png",
       "crestB": "https://cdn.torneopal.net/logo/sjpl/7x.png"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "18:30",
-      "sport": "Jääpallo",
-      "category": "PIC Hki",
-      "categoryId": "PIC",
-      "genderGroup": "Miehet",
-      "level": "alempi",
-      "teamA": "Botnia/",
-      "teamB": "HKV",
-      "venue": "Kallio tj, Hki",
-      "city": "Helsinki",
-      "lat": 60.1877,
-      "lon": 24.9514,
-      "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24387",
-      "crestA": "https://cdn.torneopal.net/logo/sjpl/3x.png",
-      "crestB": "https://cdn.torneopal.net/logo/sjpl/5x.png"
     },
     {
       "date": "2026-12-19",
