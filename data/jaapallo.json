@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:17:26.014Z",
+  "updated": "2026-12-19T22:40:32.809Z",
   "source": "finbandy.torneopal.fi (Playwright, palvelinrenderöity HTML)",
   "matches": [
     {
@@ -415,24 +415,6 @@
       "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24462",
       "crestA": "https://cdn.torneopal.net/logo/sjpl/2x.png",
       "crestB": "https://cdn.torneopal.net/logo/sjpl/7x.png"
-    },
-    {
-      "date": "2026-12-19",
-      "time": "10–1",
-      "sport": "Jääpallo",
-      "category": "Miesten Bandyliiga",
-      "categoryId": "MBL",
-      "genderGroup": "Miehet",
-      "level": "paasarja",
-      "teamA": "Botnia",
-      "teamB": "Akilles",
-      "venue": "Oulunkylä tj, Hki",
-      "city": "Helsinki",
-      "lat": 60.2185,
-      "lon": 24.9503,
-      "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24880",
-      "crestA": "https://cdn.torneopal.net/logo/sjpl/3x.png",
-      "crestB": "https://cdn.torneopal.net/logo/sjpl/1x.png"
     },
     {
       "date": "2027-01-17",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:17:21.439Z",
+  "updated": "2026-12-19T22:40:29.146Z",
   "source": "fliiga.com (Playwright, sivulle upotettu data)",
   "matches": [
     {
@@ -408,7 +408,7 @@
       "lon": 25.0788,
       "matchUrl": "https://fliiga.com/ottelut/miehet/hawks-o2-jyvaskyla-14-2-2027/",
       "crestA": "https://fliiga.com/wp-content/uploads/2025/11/logo-hawks-f-liiga-1.webp",
-      "crestB": "https://fliiga.com/wp-content/uploads/2026/11/logo-o2-jyvaskyla-f-liiga-2.webp"
+      "crestB": "https://fliiga.com/wp-content/uploads/2026/12/logo-o2-jyvaskyla-f-liiga.webp"
     },
     {
       "date": "2027-03-06",
