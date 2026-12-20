@@ -1,41 +1,7 @@
 {
-  "updated": "2026-12-20T16:32:41.539Z",
+  "updated": "2026-12-20T22:58:46.616Z",
   "source": "spl.torneopal.net widget.php (fixture)",
   "matches": [
-    {
-      "date": "2026-12-20",
-      "time": "13:15",
-      "sport": "Futsal",
-      "category": "Naisten Futsal-Liiga",
-      "categoryId": "FNL",
-      "genderGroup": "Naiset",
-      "teamA": "GFT",
-      "teamB": "FC Halikko",
-      "venue": "Matinkylän liikuntahalli",
-      "city": "Espoo",
-      "lat": 60.1594,
-      "lon": 24.7384,
-      "matchUrl": "https://tulospalvelu.palloliitto.fi/match/4270307",
-      "crestA": "https://cdn.torneopal.net/logo/palloliitto/2825x.png",
-      "crestB": "https://cdn.torneopal.net/logo/palloliitto/150x.png"
-    },
-    {
-      "date": "2026-12-20",
-      "time": "16:30",
-      "sport": "Futsal",
-      "category": "Miesten Futsal-Liiga",
-      "categoryId": "FML",
-      "genderGroup": "Miehet",
-      "teamA": "SoVo",
-      "teamB": "Vieska Futsal",
-      "venue": "Matinkylän liikuntahalli",
-      "city": "Espoo",
-      "lat": 60.1594,
-      "lon": 24.7384,
-      "matchUrl": "https://tulospalvelu.palloliitto.fi/match/4270189",
-      "crestA": "https://cdn.torneopal.net/logo/palloliitto/2880x.png",
-      "crestB": "https://cdn.torneopal.net/logo/palloliitto/3894x.png"
-    },
     {
       "date": "2027-01-02",
       "time": "13:00",

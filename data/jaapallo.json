@@ -1,25 +1,7 @@
 {
-  "updated": "2026-12-20T16:32:56.754Z",
+  "updated": "2026-12-20T22:59:01.496Z",
   "source": "finbandy.torneopal.fi (Playwright, palvelinrenderöity HTML)",
   "matches": [
-    {
-      "date": "2026-12-20",
-      "time": "14–2",
-      "sport": "Jääpallo",
-      "category": "Miesten Bandyliiga",
-      "categoryId": "MBL",
-      "genderGroup": "Miehet",
-      "level": "paasarja",
-      "teamA": "HIFK",
-      "teamB": "OLS",
-      "venue": "Kallio tj, Hki",
-      "city": "Helsinki",
-      "lat": 60.1877,
-      "lon": 24.9514,
-      "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24854",
-      "crestA": "https://cdn.torneopal.net/logo/sjpl/2x.png",
-      "crestB": "https://cdn.torneopal.net/logo/sjpl/7x.png"
-    },
     {
       "date": "2026-12-26",
       "time": "15:00",
