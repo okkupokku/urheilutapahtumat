@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T22:40:29.146Z",
+  "updated": "2026-12-20T02:54:20.587Z",
   "source": "fliiga.com (Playwright, sivulle upotettu data)",
   "matches": [
     {
@@ -307,23 +307,6 @@
       "matchUrl": "https://fliiga.com/ottelut/miehet/indians-hawks-12-3-2027/",
       "crestA": "https://fliiga.com/wp-content/uploads/2025/11/logo-indians-f-liiga-1.webp",
       "crestB": "https://fliiga.com/wp-content/uploads/2025/11/logo-hawks-f-liiga-1.webp"
-    },
-    {
-      "date": "2026-12-19",
-      "time": "16:00",
-      "sport": "Salibandy",
-      "category": "F-liiga",
-      "categoryId": "FLM",
-      "genderGroup": "Miehet",
-      "teamA": "Hawks",
-      "teamB": "Jymy",
-      "venue": "Urhea-halli",
-      "city": "Helsinki",
-      "lat": 60.2263,
-      "lon": 25.0788,
-      "matchUrl": "https://fliiga.com/ottelut/miehet/hawks-jymy-19-12-2026/",
-      "crestA": "https://fliiga.com/wp-content/uploads/2025/11/logo-hawks-f-liiga-1.webp",
-      "crestB": "https://fliiga.com/wp-content/uploads/2026/09/logo-jymy-f-liiga.webp"
     },
     {
       "date": "2026-12-27",
