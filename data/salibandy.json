@@ -1,24 +1,7 @@
 {
-  "updated": "2026-12-20T22:58:56.687Z",
+  "updated": "2026-12-21T03:13:12.507Z",
   "source": "fliiga.com (Playwright, sivulle upotettu data)",
   "matches": [
-    {
-      "date": "2026-12-20",
-      "time": "16:00",
-      "sport": "Salibandy",
-      "category": "F-liiga",
-      "categoryId": "FLM",
-      "genderGroup": "Miehet",
-      "teamA": "Oilers",
-      "teamB": "O2-Jyväskylä",
-      "venue": "Tapiolan Urheiluhalli",
-      "city": "Espoo",
-      "lat": 60.1756,
-      "lon": 24.8025,
-      "matchUrl": "https://fliiga.com/ottelut/miehet/oilers-o2-jyvaskyla-20-12-2026/",
-      "crestA": "https://fliiga.com/wp-content/uploads/2025/11/logo-oilers-f-liiga-1.webp",
-      "crestB": "https://fliiga.com/wp-content/uploads/2026/12/logo-o2-jyvaskyla-f-liiga.webp"
-    },
     {
       "date": "2027-01-09",
       "time": "16:00",
