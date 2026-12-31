@@ -1,25 +1,7 @@
 {
-  "updated": "2026-12-30T18:53:45.495Z",
+  "updated": "2026-12-31T00:46:08.504Z",
   "source": "mestis.fi (Playwright, palvelinrenderöity HTML)",
   "matches": [
-    {
-      "date": "2026-12-30",
-      "time": "18:30",
-      "sport": "Jääkiekko",
-      "category": "Mestis",
-      "categoryId": "Mestis",
-      "genderGroup": "Miehet",
-      "level": "alempi",
-      "teamA": "K-Vantaa",
-      "teamB": "TUTO Hockey",
-      "venue": "Vantaan jäähalli",
-      "city": "Vantaa",
-      "lat": 60.271,
-      "lon": 24.836,
-      "matchUrl": "https://mestis.fi/fi/ottelut/2026-2027/runkosarja/2704286/",
-      "crestA": "https://mestis.fi/static/liiga/common/img/team-logos/kiekko-vantaa.v3d7af107.png",
-      "crestB": "https://mestis.fi/static/liiga/common/img/team-logos/tuto.v00912d18.png"
-    },
     {
       "date": "2027-01-06",
       "time": "17:00",
