@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T12:00:35.202Z",
+  "updated": "2027-01-01T19:34:08.756Z",
   "source": "finbandy.torneopal.fi (Playwright, palvelinrenderöity HTML)",
   "matches": [
     {
@@ -19,6 +19,24 @@
       "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24873",
       "crestA": "https://cdn.torneopal.net/logo/sjpl/2x.png",
       "crestB": "https://cdn.torneopal.net/logo/sjpl/3x.png"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "18:30",
+      "sport": "Jääpallo",
+      "category": "Nuorten Bandyliiga",
+      "categoryId": "NUBL",
+      "genderGroup": "Miehet",
+      "level": "paasarja",
+      "teamA": "Helsinki",
+      "teamB": "WP 35",
+      "venue": "Kallio tj, Hki",
+      "city": "Helsinki",
+      "lat": 60.1877,
+      "lon": 24.9514,
+      "matchUrl": "https://finbandy.torneopal.fi/taso/ottelu.php?ottelu=24430",
+      "crestA": "https://cdn.torneopal.net/logo/sjpl/2x.png",
+      "crestB": "https://cdn.torneopal.net/logo/sjpl/10x.png"
     },
     {
       "date": "2027-NaN-NaN",
