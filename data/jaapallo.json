@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T19:16:09.782Z",
+  "updated": "2027-01-01T01:02:33.325Z",
   "source": "finbandy.torneopal.fi (Playwright, palvelinrenderöity HTML)",
   "matches": [
     {
@@ -21,7 +21,7 @@
       "crestB": "https://cdn.torneopal.net/logo/sjpl/3x.png"
     },
     {
-      "date": "2026-NaN-NaN",
+      "date": "2027-NaN-NaN",
       "time": "Ottelu siirtyy",
       "sport": "Jääpallo",
       "category": "PIC Hki",
